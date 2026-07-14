@@ -177,13 +177,11 @@ GET /books/search?author=Fitzgerald&title=Gatsby
 
 ## Author
 
-**Leon Maina**
+**Nelly Githinji**
 
-Business Analyst | Product Designer | Software Developer
+REG NO: C027-01-0837/2024
 
-Email: leonwahungu@gmail.com
-
-GitHub: https://github.com/<your-github-username>
+GitHub: https://github.com/nellygwamuyu
 
 ---
 
@@ -191,10 +189,3 @@ GitHub: https://github.com/<your-github-username>
 
 This project was created for educational purposes as part of the PostgreSQL & SQLModel Lab.
 ````
-
-Replace:
-
-* `<your-username>` with your GitHub username (e.g., `Leon-Maina`)
-* `<your-github-username>` with your actual GitHub profile.
-
-This README is professional, GitHub-friendly, and suitable for submission as part of your lab.
